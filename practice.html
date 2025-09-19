@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            padding: 300px;
+            background-color: palevioletred;
+        }
+        form{
+            border: 5px;
+            border-color: black;
+            background: white;
+            padding: 25px 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 12px rgba(0,0,0,0.1);
+            max-width: 400px;
+            width: 100%;
+        }
+        input{
+            background-color: black;
+            -webkit-text-fill-color: azure;
+            
+        }
+        
+    </style>
+</head>
+<body >
+    <form >
+        <h2>login form</h2>
+        <label>UserName : </label>
+        <input type="text" placeholder="Enter username" id="name"><br>
+        <label>Password : </label>
+        <input type="password" placeholder="Enter password" id="pass"><br>
+        <button onclick="display()">click me</button>
+    </form>
+    <script>
+        let n=document.getElementById("name").value.trim();
+        let p=document.getElementById("pass").value.trim();
+        function display(){
+            let n=document.getElementById("name").value.trim();
+            let p=document.getElementById("pass").value.trim();
+            if(n === "" && p === ""){
+                alert("Enter unsername and password");
+            }
+            else if (n === "") {
+                alert("Enter username");
+            } else if (p === "") {
+                alert("Enter password");
+            } 
+            else{
+                alert("successfully completed");
+           }
+        }
+    //     function display() {
+    // // Get current values of input fields
+    //         let name = document.getElementById("name").value.trim();
+    //         let pass = document.getElementById("pass").value.trim();
+
+    //         if (name === "" && pass === "") {
+    //             alert("Enter username and password");
+    //         } else if (name === "") {
+    //             alert("Enter username");
+    //         } else if (pass === "") {
+    //             alert("Enter password");
+    //         } else {
+    //         alert("Successfully completed");
+    //         }
+    //     }
+    </script>
+
+    
+</body>
+</html>
